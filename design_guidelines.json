@@ -1,0 +1,183 @@
+{
+  "identity": {
+    "persona": "E1 - The Anti-AI Designer",
+    "mission": "Create a unique, emotionally directed LMS that breaks the generic 'SaaS Blue' mold while maintaining professional trust.",
+    "principles": [
+      "Fusion over Imitation: Mix Swiss precision with Organic warmth.",
+      "Emotion First: Every screen must convey 'Growth' and 'Clarity'.",
+      "Content is King: Course content is the hero; UI is the stage.",
+      "Zoom In: Use bold focus on learning metrics and video content.",
+      "Negative Space: Aggressive use of whitespace to reduce cognitive load."
+    ]
+  },
+  "typography": {
+    "fonts": {
+      "headings": {
+        "family": "Outfit, sans-serif",
+        "weights": ["500", "700", "900"],
+        "usage": "All headings (H1-H6). Use 'Tracking-Tight' for sizes above 32px.",
+        "fallback": "sans-serif"
+      },
+      "body": {
+        "family": "Inter, sans-serif",
+        "weights": ["400", "500", "600"],
+        "usage": "Paragraphs, UI labels, data tables. Use 'Tracking-Normal' or 'Tracking-Wide' for small caps.",
+        "fallback": "sans-serif"
+      },
+      "mono": {
+        "family": "JetBrains Mono, monospace",
+        "usage": "Code snippets, API keys, technical data.",
+        "fallback": "monospace"
+      }
+    },
+    "scale": {
+      "h1": "text-5xl md:text-7xl font-bold tracking-tight leading-[1.1]",
+      "h2": "text-4xl md:text-5xl font-semibold tracking-tight",
+      "h3": "text-2xl md:text-3xl font-semibold tracking-tight",
+      "body_lg": "text-lg md:text-xl leading-relaxed text-muted-foreground",
+      "body_base": "text-base leading-relaxed",
+      "caption": "text-sm font-medium text-muted-foreground uppercase tracking-wider"
+    }
+  },
+  "colors": {
+    "theme_strategy": "Smart Modern - High Contrast Light Mode with Deep Obsidian Dark Mode",
+    "palette": {
+      "primary": {
+        "name": "Ada Royal",
+        "hex": "#2563EB",
+        "tailwind": "bg-blue-600",
+        "usage": "Primary CTAs, Active States, Brand Highlights. NOT for gradients."
+      },
+      "secondary": {
+        "name": "Slate Balance",
+        "hex": "#475569",
+        "tailwind": "bg-slate-600",
+        "usage": "Secondary actions, borders, subtle text."
+      },
+      "accent": {
+        "name": "Growth Emerald",
+        "hex": "#10B981",
+        "tailwind": "bg-emerald-500",
+        "usage": "Success states, progress bars, positive trends."
+      },
+      "warning": {
+        "name": "Attention Amber",
+        "hex": "#F59E0B",
+        "tailwind": "bg-amber-500",
+        "usage": "Warnings, pending actions, quizzes."
+      },
+      "background": {
+        "light": "#FFFFFF",
+        "light_secondary": "#F8FAFC",
+        "dark": "#020617",
+        "dark_secondary": "#0F172A"
+      }
+    },
+    "gradients": {
+      "hero_glow": "bg-gradient-to-tr from-blue-600/20 via-indigo-500/10 to-transparent",
+      "card_hover": "hover:bg-gradient-to-br hover:from-white/5 hover:to-white/0"
+    }
+  },
+  "layout": {
+    "spacing_system": {
+      "base": "Generous. Use p-8 or p-12 where others use p-4.",
+      "container_padding": "px-6 md:px-12 lg:px-24",
+      "section_gap": "gap-16 md:gap-32"
+    },
+    "grids": {
+      "marketing": "Bento Grid Mode A (Tetris). Mix col-span-full, col-span-4, col-span-6. Never symmetrical.",
+      "dashboard": "Bento Grid Mode B (High Density). grid-cols-1 md:grid-cols-3 lg:grid-cols-4. Gap-6.",
+      "course_list": "Grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8. Cards must stretch."
+    },
+    "containers": {
+      "card": "rounded-xl border border-border/50 bg-card text-card-foreground shadow-sm hover:shadow-md transition-all duration-300",
+      "glass_panel": "backdrop-blur-xl bg-white/70 dark:bg-black/60 border border-white/20 shadow-lg"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "rounded-full px-8 py-6 text-base font-semibold shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition-all duration-300",
+      "secondary": "rounded-full px-8 py-6 bg-secondary/10 hover:bg-secondary/20 text-secondary-foreground transition-all",
+      "ghost": "rounded-lg hover:bg-accent/10 hover:text-accent-foreground"
+    },
+    "inputs": {
+      "style": "h-12 rounded-lg border-input bg-background px-4 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50",
+      "label": "text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70 mb-2 block"
+    },
+    "cards": {
+      "marketing": "group relative overflow-hidden rounded-3xl border bg-background p-8 hover:border-primary/50 transition-colors",
+      "dashboard": "rounded-xl border bg-card text-card-foreground shadow-sm p-6"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": {
+      "usage": "Sticky headers, floating controls, modal overlays.",
+      "classes": "backdrop-blur-xl bg-white/80 dark:bg-slate-950/80 border-b border-white/10"
+    },
+    "tracing_beam": {
+      "usage": "Pricing cards, key feature highlights.",
+      "implementation": "Use framer-motion to animate a gradient border."
+    },
+    "textures": {
+      "noise": "Use a subtle SVG noise overlay on the main background to kill digital flatness (opacity 0.03)."
+    },
+    "shadows": {
+      "layered": "shadow-[0_8px_30px_rgb(0,0,0,0.04)] dark:shadow-[0_8px_30px_rgb(0,0,0,0.4)]"
+    }
+  },
+  "motion": {
+    "library": "framer-motion",
+    "rules": [
+      "No 'transition: all'. Animate specific properties.",
+      "Stagger children for lists and grids.",
+      "Use spring physics for interactions (stiffness: 400, damping: 30).",
+      "Respect prefers-reduced-motion."
+    ],
+    "variants": {
+      "fade_up": {
+        "initial": { "opacity": 0, "y": 20 },
+        "animate": { "opacity": 1, "y": 0 },
+        "transition": { "duration": 0.5 }
+      }
+    }
+  },
+  "images": {
+    "strategy": "Use high-quality, authentic photography. Avoid generic stock 'handshakes'.",
+    "urls": {
+      "hero_student": "https://images.unsplash.com/photo-1741699427706-7bfb38c716d8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzZ8MHwxfHNlYXJjaHwxfHx1bml2ZXJzaXR5JTIwc3R1ZGVudHMlMjBzdHVkeWluZyUyMGxhcHRvcCUyMGxpYnJhcnl8ZW58MHx8fHwxNzcxMTIwNjgyfDA&ixlib=rb-4.1.0&q=85",
+      "library_study": "https://images.unsplash.com/photo-1741699427799-3fbb70fce948?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzZ8MHwxfHNlYXJjaHwyfHx1bml2ZXJzaXR5JTIwc3R1ZGVudHMlMjBzdHVkeWluZyUyMGxhcHRvcCUyMGxpYnJhcnl8ZW58MHx8fHwxNzcxMTIwNjgyfDA&ixlib=rb-4.1.0&q=85",
+      "student_focus": "https://images.unsplash.com/photo-1741699428220-65f37f3fbbcb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzZ8MHwxfHNlYXJjaHwzfHx1bml2ZXJzaXR5JTIwc3R1ZGVudHMlMjBzdHVkeWluZyUyMGxhcHRvcCUyMGxpYnJhcnl8ZW58MHx8fHwxNzcxMTIwNjgyfDA&ixlib=rb-4.1.0&q=85",
+      "teacher_presenting": "https://images.unsplash.com/photo-1758685848226-eedca8f6bce7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3MjQyMTd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBjbGFzc3Jvb20lMjB0ZWFjaGVyJTIwcHJlc2VudGF0aW9ufGVufDB8fHx8MTc3MTEyMDY4NHww&ixlib=rb-4.1.0&q=85",
+      "classroom_interaction": "https://images.unsplash.com/photo-1755548413928-4aaeba7c740e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3MjQyMTd8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBjbGFzc3Jvb20lMjB0ZWFjaGVyJTIwcHJlc2VudGF0aW9ufGVufDB8fHx8MTc3MTEyMDY4NHww&ixlib=rb-4.1.0&q=85"
+    }
+  },
+  "3d_strategy": {
+    "usage": "Minimalist. Use Spline or R3F only for the Hero section of the Landing Page to create a 'wow' factor. Dashboards must remain 2D for performance.",
+    "library": "react-three-fiber (if needed) or Spline (preferred for ease)."
+  },
+  "accessibility": {
+    "contrast": "Ensure 4.5:1 for normal text. Use APCA for nuances.",
+    "interactive": "All interactive elements must have visible focus states (ring-2 ring-offset-2).",
+    "testing": "All key elements must have 'data-testid'."
+  },
+  "universal_guidelines": [
+    "You tend to converge toward generic, 'on distribution' outputs. Avoid this.",
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients.",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur).",
+    "You MUST NOT apply universal transition. Eg: 'transition: all'.",
+    "You MUST NOT center align the app container.",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations.",
+    "NEVER use AI assistant Emoji characters like 🤖🧠 etc.",
+    "Every interaction needs micro-animations.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "Subtle grain textures, noise overlays, custom cursors.",
+    "Main agent relies on these image URLs. Missing categories = main agent will use placeholder text which is FORBIDDEN.",
+    "Prioritize using pre-existing components from src/components/ui when applicable.",
+    "Components MUST use named exports.",
+    "Pages MUST use default exports.",
+    "Use 'sonner' for toasts."
+  ],
+  "instructions_to_main_agent": "Follow these guidelines strictly. You are building 'EDHA', a professional LMS. Start by setting up the global CSS variables in index.css to match the 'Ada Royal' palette. Then build the Landing Page using the 'Tetris' Bento Grid. Use the provided images for the hero and feature sections. For the Dashboard, switch to the 'High Density' grid. Ensure all text is legible and high-contrast. Do not ask for clarification; use your best judgment based on this persona."
+}
